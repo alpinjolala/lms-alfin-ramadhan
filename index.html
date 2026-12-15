@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMS Muhammad Alfin Ramadhan, S.IP., M.A.</title>
+  <meta name="description" content="Portal perkuliahan terpadu, presensi, rubrik penilaian, bimbingan skripsi, kartu digital mahasiswa, dan apresiasi poin." />
+  <link id="dynamic-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='11' fill='%231A64EB'/%3E%3Ctext x='22' y='28' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-size='18' font-weight='800'%3EMA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+  </noscript>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('lms_alfin_theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div id="top-progress-bar" class="top-progress-bar" role="progressbar" aria-label="Status pemuatan" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="app-root" class="app-root"></div>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn hidden" aria-label="Kembali ke atas halaman" title="Kembali ke atas"></button>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-head">
+        <h2 id="modal-title" class="modal-title">Dialog</h2>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Tutup dialog"></button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+
+  <div id="print-area" class="print-area hidden" aria-hidden="true"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/ikon.js" defer></script>
+  <script src="js/qr-barcode.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/struk-printer.js" defer></script>
+  <script src="js/export.js" defer></script>
+  <script src="js/views-extra.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
